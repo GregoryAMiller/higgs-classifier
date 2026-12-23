@@ -1,0 +1,10 @@
+# Holds the dataset, so only the first run downloads it (about 8 GB unpacked).
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: higgs-dataset
+spec:
+  accessModes: [ReadWriteOnce]
+  resources:
+    requests:
+      storage: 15Gi

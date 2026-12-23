@@ -1,0 +1,19 @@
+Using device: cuda
+Downloading HIGGS dataset from https://archive.ics.uci.edu/ml/machine-learning-databases/00280/HIGGS.csv.gz ...
+Download complete, decompressing...
+Decompression complete.
+Loading HIGGS dataset into memory...
+Data loading time: 174.94 sec
+Model initialization time: 1.33 sec
+Epoch 1/5 - avg loss: 0.525197
+Epoch 2/5 - avg loss: 0.486521
+Epoch 3/5 - avg loss: 0.477708
+Epoch 4/5 - avg loss: 0.472269
+Epoch 5/5 - avg loss: 0.468664
+Training time: 973.79 sec
+Testing time: 13.50 sec
+
+Test accuracy: 77.1458%
+Total pipeline time (excluding download): 1163.56 sec
+Device used: cuda
+GPU: NVIDIA GeForce GTX 1080 Ti

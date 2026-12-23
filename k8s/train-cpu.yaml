@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: higgs-cpu
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      volumes:
+        - name: dataset
+          persistentVolumeClaim: {claimName: higgs-dataset}
+      containers:
+        - name: train
+          image: your-name/higgs-train:latest
+          volumeMounts:
+            - {name: dataset, mountPath: /app/data}
+          resources:
+            requests: {cpu: 6, memory: 20Gi}
+            limits: {cpu: 8, memory: 24Gi}

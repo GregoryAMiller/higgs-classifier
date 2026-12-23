@@ -1,0 +1,16 @@
+Using device: cpu
+Dataset already present at /app/data/HIGGS.csv, skipping download.
+Loading HIGGS dataset into memory...
+Data loading time: 627.64 sec
+Model initialization time: 0.76 sec
+Epoch 1/5 - avg loss: 0.522431
+Epoch 2/5 - avg loss: 0.484949
+Epoch 3/5 - avg loss: 0.476637
+Epoch 4/5 - avg loss: 0.471835
+Epoch 5/5 - avg loss: 0.468323
+Training time: 6006.75 sec
+Testing time: 67.21 sec
+
+Test accuracy: 77.1612%
+Total pipeline time (excluding download): 6702.36 sec
+Device used: cpu
